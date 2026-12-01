@@ -1,7 +1,7 @@
 url: https://backrest.joshuastock.net
-status: up
-code: 200
-responseTime: 407
-lastUpdated: 2026-11-30T03:59:29.712Z
+status: down
+code: 502
+responseTime: 101
+lastUpdated: 2026-12-01T11:34:22.714Z
 startTime: 2025-04-09T15:37:01.825Z
 generator: Upptime <https://github.com/upptime/upptime>
