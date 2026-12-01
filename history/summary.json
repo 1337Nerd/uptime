@@ -9,12 +9,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "93.22%",
+    "uptimeYear": "93.23%",
     "time": 393,
     "timeDay": 227,
     "timeWeek": 423,
     "timeMonth": 1109,
-    "timeYear": 429,
+    "timeYear": 430,
     "dailyMinutesDown": {
       "2026-02-05": 21,
       "2026-03-15": 66,
@@ -136,11 +136,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/autobrr.joshuastock.net.ico",
     "slug": "autobrr",
     "status": "down",
-    "uptime": "91.52%",
-    "uptimeDay": "99.42%",
-    "uptimeWeek": "99.92%",
+    "uptime": "91.50%",
+    "uptimeDay": "86.16%",
+    "uptimeWeek": "98.02%",
     "uptimeMonth": "98.78%",
-    "uptimeYear": "86.57%",
+    "uptimeYear": "86.53%",
     "time": 426,
     "timeDay": 101,
     "timeWeek": 538,
@@ -247,7 +247,7 @@
       "2026-10-17": 1440,
       "2026-10-16": 1440,
       "2026-10-15": 850,
-      "2026-12-01": 8
+      "2026-12-01": 199
     }
   },
   {
@@ -256,11 +256,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/backrest.joshuastock.net.ico",
     "slug": "backrest",
     "status": "down",
-    "uptime": "94.73%",
-    "uptimeDay": "99.43%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "91.99%",
+    "uptime": "94.71%",
+    "uptimeDay": "86.17%",
+    "uptimeWeek": "98.02%",
+    "uptimeMonth": "99.55%",
+    "uptimeYear": "91.96%",
     "time": 308,
     "timeDay": 101,
     "timeWeek": 289,
@@ -326,7 +326,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 614,
-      "2026-12-01": 8
+      "2026-12-01": 199
     }
   },
   {
@@ -510,7 +510,7 @@
     "timeMonth": 161,
     "timeYear": 176,
     "dailyMinutesDown": {
-      "2026-12-01": 703,
+      "2026-12-01": 894,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -894,7 +894,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 703,
+      "2026-12-01": 894,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1267,11 +1267,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/music.joshuastock.net.ico",
     "slug": "feishin",
     "status": "down",
-    "uptime": "94.93%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "92.17%",
+    "uptime": "94.91%",
+    "uptimeDay": "86.46%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "99.55%",
+    "uptimeYear": "92.13%",
     "time": 447,
     "timeDay": 91,
     "timeWeek": 1220,
@@ -1336,7 +1336,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 609,
-      "2026-12-01": 4
+      "2026-12-01": 195
     }
   },
   {
@@ -1345,16 +1345,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/filebrowser.joshuastock.net.ico",
     "slug": "filebrowser",
     "status": "down",
-    "uptime": "95.05%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "89.50%",
+    "uptime": "95.04%",
+    "uptimeDay": "86.47%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "89.47%",
     "time": 304,
     "timeDay": 95,
     "timeWeek": 298,
     "timeMonth": 328,
-    "timeYear": 286,
+    "timeYear": 285,
     "dailyMinutesDown": {
       "2025-12-22": 21,
       "2026-01-09": 31,
@@ -1426,7 +1426,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 609,
-      "2026-12-01": 4
+      "2026-12-01": 195
     }
   },
   {
@@ -1521,11 +1521,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/immich.joshuastock.net.ico",
     "slug": "immich",
     "status": "down",
-    "uptime": "94.20%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "91.14%",
+    "uptime": "94.18%",
+    "uptimeDay": "86.48%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "91.11%",
     "time": 307,
     "timeDay": 90,
     "timeWeek": 350,
@@ -1599,7 +1599,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 609,
-      "2026-12-01": 4
+      "2026-12-01": 195
     }
   },
   {
@@ -1680,11 +1680,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/jellyfin.joshuastock.net.ico",
     "slug": "jellyfin",
     "status": "down",
-    "uptime": "95.67%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "89.78%",
+    "uptime": "95.65%",
+    "uptimeDay": "86.48%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "89.75%",
     "time": 509,
     "timeDay": 82,
     "timeWeek": 456,
@@ -1779,7 +1779,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 608,
-      "2026-12-01": 4
+      "2026-12-01": 195
     }
   },
   {
@@ -1788,16 +1788,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/jellyseerr.joshuastock.net.ico",
     "slug": "jellyseerr",
     "status": "down",
-    "uptime": "95.50%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "85.97%",
-    "uptimeYear": "90.87%",
+    "uptime": "95.48%",
+    "uptimeDay": "86.50%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "85.54%",
+    "uptimeYear": "90.84%",
     "time": 743,
     "timeDay": 121,
     "timeWeek": 740,
     "timeMonth": 728,
-    "timeYear": 711,
+    "timeYear": 713,
     "dailyMinutesDown": {
       "2026-01-09": 31,
       "2026-01-28": 41,
@@ -1866,7 +1866,7 @@
       "2026-11-03": 1440,
       "2026-11-02": 1440,
       "2026-11-01": 205,
-      "2026-12-01": 3
+      "2026-12-01": 194
     }
   },
   {
@@ -1875,11 +1875,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/jfa-go.joshuastock.net.ico",
     "slug": "jfa-go",
     "status": "down",
-    "uptime": "96.67%",
-    "uptimeDay": "99.77%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "93.22%",
+    "uptime": "96.66%",
+    "uptimeDay": "86.51%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "93.18%",
     "time": 302,
     "timeDay": 96,
     "timeWeek": 258,
@@ -1941,7 +1941,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 608,
-      "2026-12-01": 3
+      "2026-12-01": 194
     }
   },
   {
@@ -1950,18 +1950,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/karakeep.joshuastock.net.ico",
     "slug": "karakeep",
     "status": "down",
-    "uptime": "41.75%",
+    "uptime": "41.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "4.77%",
+    "uptimeYear": "4.73%",
     "time": 371,
     "timeDay": 130,
     "timeWeek": 174,
     "timeMonth": 246,
-    "timeYear": 292,
+    "timeYear": 291,
     "dailyMinutesDown": {
-      "2026-12-01": 704,
+      "2026-12-01": 895,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -2318,16 +2318,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/navidrome.joshuastock.net.ico",
     "slug": "navidrome",
     "status": "down",
-    "uptime": "92.86%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "88.64%",
+    "uptime": "92.84%",
+    "uptimeDay": "86.54%",
+    "uptimeWeek": "98.08%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "88.61%",
     "time": 416,
     "timeDay": 73,
     "timeWeek": 568,
     "timeMonth": 583,
-    "timeYear": 431,
+    "timeYear": 432,
     "dailyMinutesDown": {
       "2025-12-30": 130,
       "2026-02-03": 29,
@@ -2401,7 +2401,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 607,
-      "2026-12-01": 3
+      "2026-12-01": 194
     }
   },
   {
@@ -2455,11 +2455,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ollama.joshuastock.net.ico",
     "slug": "ollama",
     "status": "down",
-    "uptime": "95.02%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.59%",
-    "uptimeYear": "87.77%",
+    "uptime": "95.01%",
+    "uptimeDay": "86.55%",
+    "uptimeWeek": "98.08%",
+    "uptimeMonth": "99.15%",
+    "uptimeYear": "87.74%",
     "time": 329,
     "timeDay": 95,
     "timeWeek": 385,
@@ -2546,7 +2546,7 @@
       "2026-10-28": 607,
       "2026-11-22": 177,
       "2026-11-21": 0,
-      "2026-12-01": 3
+      "2026-12-01": 194
     }
   },
   {
@@ -2555,16 +2555,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/portainer.joshuastock.net.ico",
     "slug": "portainer",
     "status": "down",
-    "uptime": "90.65%",
+    "uptime": "90.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "77.53%",
+    "uptimeYear": "77.50%",
     "time": 292,
     "timeDay": 184,
     "timeWeek": 269,
     "timeMonth": 225,
-    "timeYear": 258,
+    "timeYear": 257,
     "dailyMinutesDown": {
       "2026-03-03": 24,
       "2026-03-15": 99,
@@ -2618,7 +2618,7 @@
       "2026-09-29": 394,
       "2026-09-30": 213,
       "2026-10-06": 522,
-      "2026-12-01": 704,
+      "2026-12-01": 895,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -2861,7 +2861,7 @@
     "timeMonth": 239,
     "timeYear": 298,
     "dailyMinutesDown": {
-      "2026-12-01": 704,
+      "2026-12-01": 895,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -3313,7 +3313,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/technitium.joshuastock.net.ico",
     "slug": "technitium",
     "status": "down",
-    "uptime": "25.65%",
+    "uptime": "25.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -3324,7 +3324,7 @@
     "timeMonth": 180,
     "timeYear": 201,
     "dailyMinutesDown": {
-      "2026-12-01": 704,
+      "2026-12-01": 895,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -3697,11 +3697,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/torrent.joshuastock.net.ico",
     "slug": "torrent",
     "status": "down",
-    "uptime": "95.45%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "87.99%",
+    "uptime": "95.44%",
+    "uptimeDay": "86.58%",
+    "uptimeWeek": "98.08%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "87.96%",
     "time": 658,
     "timeDay": 107,
     "timeWeek": 266,
@@ -3780,7 +3780,7 @@
       "2026-10-17": 1440,
       "2026-10-16": 1440,
       "2026-10-15": 843,
-      "2026-12-01": 3
+      "2026-12-01": 193
     }
   },
   {
@@ -3789,16 +3789,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/twitch.joshuastock.net.ico",
     "slug": "twitch",
     "status": "down",
-    "uptime": "93.54%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "90.77%",
+    "uptime": "93.53%",
+    "uptimeDay": "86.59%",
+    "uptimeWeek": "98.08%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "90.74%",
     "time": 289,
     "timeDay": 87,
     "timeWeek": 239,
     "timeMonth": 293,
-    "timeYear": 292,
+    "timeYear": 291,
     "dailyMinutesDown": {
       "2026-01-23": 36,
       "2026-03-03": 24,
@@ -3863,7 +3863,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 606,
-      "2026-12-01": 2
+      "2026-12-01": 193
     }
   },
   {
@@ -3872,7 +3872,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/umami.joshuastock.net.ico",
     "slug": "umami",
     "status": "up",
-    "uptime": "96.77%",
+    "uptime": "96.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
