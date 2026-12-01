@@ -1,7 +1,7 @@
 url: https://navidrome.joshuastock.net
-status: up
-code: 200
-responseTime: 1642
-lastUpdated: 2026-11-30T04:04:09.269Z
+status: down
+code: 502
+responseTime: 73
+lastUpdated: 2026-12-01T11:40:43.934Z
 startTime: 2025-03-18T21:34:51.264Z
 generator: Upptime <https://github.com/upptime/upptime>
