@@ -1,7 +1,7 @@
 url: https://ollama.joshuastock.net
-status: down
-code: 403
-responseTime: 142
-lastUpdated: 2027-01-01T18:02:01.785Z
+status: up
+code: 200
+responseTime: 193
+lastUpdated: 2027-01-01T23:15:00.694Z
 startTime: 2024-03-10T20:21:17.304Z
 generator: Upptime <https://github.com/upptime/upptime>
